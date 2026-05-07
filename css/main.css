@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+}
+
+html, body {
+  min-height: 100vh;
+  font-size: 17px;
+  margin: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #edf6f7;
+  background: linear-gradient(45deg, #7d8e94, #0c3446);
+}
+
+.header {
+  background: linear-gradient(#298387, #292b2f);
+  padding: 9px 0;
+}
+
+.container {
+  max-width: 1120px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+.users {
+  padding: 30px;
+  border: 1px solid #fff;
+}
+
+.users-list {
+  list-style: none;
+}
+
+.btns {
+  margin: 20px 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.btn-send {
+  background: #5cafef;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border: 1px solid #ffddff;
+  border-radius: 8px;
+  max-width: 100px;
+}
+
+#sort-table th, #sort-table td {
+  padding: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: left;
+}
+
+#sort-table thead tr:hover {
+  background-color: #34a1a7 !important;
+}
+
+#text-edit {
+  background: #292b2f;
+  color: white;
+  border: 1px solid #5cafef;
+  padding: 10px;
+  font-family: inherit;
+}
+
+.new-char {
+  margin-left: 5px;
+  font-weight: bold;
+  color: #5cafef;
+}/*# sourceMappingURL=main.css.map */

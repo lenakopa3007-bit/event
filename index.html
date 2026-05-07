@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>31 JS Event</title>
+        <link rel="stylesheet" href="./css/main.css">
+    </head>
+    <body>
+        <header class="header">
+            <div class="container">
+                <h1>JS From Olena Nesterenko</h1>
+                <h2>Event</h2>
+            </div>
+
+        </header>
+        <main class="main">
+            <div class="container">
+                <section>
+                    <h2 class="title tilte_2">JavaScript Lessons</h2>
+                    <ul class="lesson-list">
+                        <li class="lesson-list__item">JS Start</li>
+                        <li class="lesson-list__item">JS Type of Data</li>
+                        <li class="lesson-list__item">JS Operators</li>
+                        <li class="lesson-list__item">JS Conditions</li>
+                        <li class="lesson-list__item">JS Ciklu</li>
+                        <li class="lesson-list__item">JS Function</li>
+                        <li class="lesson-list__item">JS Object</li>
+                        <li class="lesson-list__item">JS Array</li>
+                        <li class="lesson-list__item">JS Arrays Method</li>
+                        <li class="lesson-list__item">JS Event</li>
+                    </ul>
+                    <div id="block-new-el">
+                        <input type="text" id="tag-name"
+                            placeholder="Enter Tag name">
+                        <button id="btn_add_el">Create Tag</button>
+                    </div>
+
+                </section>
+                <div class="btns">
+                    <a href="#" class="btn" data-purpose="action">Start</a>
+                    <a href="#" class="btn" data-purpose="action">Finish</a>
+                    <a href="#" class="btn" data-purpose="action">Change</a>
+                    <a href="#" class="btn" data-purpose="action">Send</a>
+                </div>
+
+                <section class="currency">
+                    <h2 class="visually-hidden">Currency Selection</h2>
+                    <div class="btns" id="btns-currency">
+                        <a href="#" class="btn" id="btn-usd"
+                            data-currency="42.2" data-title="dollar">USD</a>
+                        <a href="#" class="btn" id="btn-eur"
+                            data-currency="45.2" data-title="euro">EUR</a>
+                        <a href="#" class="btn" id="btn-zlot"
+                            data-currency="9.8" data-title="zlotuj">Zlot</a>
+                    </div>
+                </section>
+                <div id="input_inner">
+                    <input type="text" id="user-name" placeholder="Enter your name">
+
+                    <button>Clear</button>
+                </div>
+                <!--1. Редактор тексту (Ctrl+E / Ctrl+S)-->
+                <section class="container">
+                    <h3>Task 1: Edit Text (Ctrl+E to Edit, Ctrl+S to Save)</h3>
+                    <div id="editable-container">
+                        <div id="text-display">Це текст, який можна редагувати. Натисніть Ctrl+E.</div>
+                    </div>
+                </section>
+
+                <!--2. Сортування таблиці-->
+                <section class="container">
+                    <h3>Task 2: Sortable Table</h3>
+                    <table id="sort-table" style="width:100%; border-collapse: collapse; margin-top: 10px;">
+                        <thead>
+                            <tr style="cursor: pointer; background: #298387;">
+                                <th data-type="string">Ім'я (String)</th>
+                                <th data-type="number">Вік (Number)</th>
+                                <th data-type="number">ID (Number)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Olena</td><td>25</td><td>102</td></tr>
+                            <tr><td>Oleg</td><td>30</td><td>101</td></tr>
+                            <tr><td>Maxim</td><td>28</td><td>105</td></tr>
+                            <tr><td>Artem</td><td>15</td><td>103</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <!--3. Блок зі зміною розміру (Resizable)-->
+                <section class="container">
+                    <h3>Task 3: Resizable Block</h3>
+                    <div id="resizable-box" style="width: 200px; 
+                        height: 150px; border: 2px solid #fff; 
+                        position: relative; padding: 10px; 
+                        overflow: hidden; background: rgba(255,255,255,0.1);">
+                        Тягніть за правий нижній кут, щоб змінити мій розмір.
+                        <div id="resize-handle" style="width: 15px; 
+                        height: 15px; background: #5cafef; 
+                        position: absolute; right: 0; bottom: 0; 
+                        cursor: nwse-resize;"></div>
+                    </div>
+                </section>
+
+            </div>
+
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <p id="rights">All rights reserved!</p>
+            </div>
+        </footer>
+
+        <script src="./js/event.js"></script>
+        <!-- <script src="./js/navigation.js"></script> -->
+    </body>
+</html>
